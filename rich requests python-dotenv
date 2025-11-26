@@ -1,0 +1,7 @@
+sports_bot/
+ ├─ dashboard.py                 # Full live dashboard script
+ ├─ best_odds_full.py            # API adapter/helper functions
+ ├─ best_odds_alerts_enhanced.py # Arbitrage & alert functions
+ ├─ team_map.csv                 # Optional team mapping file
+ ├─ requirements.txt
+ └─ .env.example
